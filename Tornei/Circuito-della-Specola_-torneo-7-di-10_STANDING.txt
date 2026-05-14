@@ -1,0 +1,55 @@
+ Circuito della Specola: torneo 7 di 10
+26/03/2026, 26/03/2026
+
+Classifica al turno 7
+
+Pos. Num.    Nome                      Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+-------------------------------------------------------------------------------------
+1    1    CN Gennari, Jacopo           m    ITA | 2064 2628  | 7.0  31.5 29    31.5  
+2    12   1N Boerci, Leonardo          m    ITA | 1856 2011  | 6.0  29   27    22    
+3    2    CN Brunelli, Giovanni        m    ITA | 2058 1892  | 5.0  34   31    21    
+4    9    1N De Bona, Filippo          m    ITA | 1892 1895  | 5.0  27.5 27.5  16    
+5    11   1N Tatulli Uva, Alberto      m    ITA | 1857 1874  | 5.0  27.5 25.5  17.5  
+6    6    1N Boraso, Francesco         m    ITA | 1972 1707  | 5.0  26.5 24.5  17    
+7    7    CN Guernieri, Luca           m    ITA | 1944 1832  | 5.0  26.5 24    18    
+8    13   1N Scagliarini, Tomas        m    ITA | 1828 1906  | 5.0  24   23    15    
+9    18   2N Pintonello, Francesco     m    ITA | 1711 1930  | 4.5  30.5 27.5  18.75 
+10   16   2N Cescatti, Riccardo        m    ITA | 1755 1825  | 4.5  30.5 27.5  16.5  
+11   3    CN Garonzi, Martino          m    ITA | 2019 1800  | 4.5  30   27    16.75 
+12   10   1N Rampin, Tommaso           m    ITA | 1889 1834  | 4.5  28.5 26.5  15.25 
+13   4    1N Gazzato, Nicolo`          m    ITA | 2016 1654  | 4.5  22.5 20.5  12.25 
+14   15   1N Celadin, Fabio            m    ITA | 1806 1934  | 4.0  33   30    16.5  
+15   29      GALLIGIONI TOMMASO        m    ITA | 1399 1714  | 4.0  30   27    14    
+16   44      Uderzo, Dorian            m    ITA | 1399 1881  | 4.0  29.5 27.5  13.5  
+17   14      Ghasemi, Mohammadhossein  m    ISL | 1826 1751  | 4.0  28   25.5  14    
+18   19      Baymani, Soroush          m    IRI | 1709 1695  | 4.0  25.5 25.5  11.5  
+19   8       Breitman,Nelson Rodrigues m    BRA | 1920 1568  | 4.0  25.5 23.5  12.5  
+20   41      Novellini Gianluca        m    ITA | 1399 1690  | 4.0  23.5 21.5  11.5  
+21   46      Fetz Daniel               m    Ita | 1399 1614  | 4.0  23   21    12.5  
+22   42      Riemann Piet              m    GER | 1399 1578  | 4.0  21   19    10    
+23   30      Gay, Alessandro           m    GER | 1399 1608  | 3.5  25.5 23    11    
+24   39      MIOLATO ANDREA            m    ITA | 1399 1749  | 3.5  25   22.5  10.25 
+25   21   2N Piovesan, Sara            f    ITA | 1680 1468  | 3.5  21.5 19.5  8.25  
+26   20   1N Belloni, Umberto          m    ITA | 1680 1554  | 3.0  28.5 26    9.5   
+27   25      D 'ESTE NICOLO '          m    ITA | 1399 1594  | 3.0  26   23.5  8.5   
+28   17   2N Barbara paoli             f    ITA | 1712 1419  | 3.0  24.5 22.5  9     
+29   38      Middendorf, Felix         m    GER | 1399 1533  | 3.0  21   21    5     
+30   24      Mork, Anders              m    NOR | 1422 1443  | 3.0  20.5 20.5  6     
+31   37      Malatesta Francesco       m    ITA | 1399 1584  | 3.0  20.5 19.5  5     
+32   43      Skordilis, Achilleas NA   m    GRE | 1399 1478  | 3.0  19   19    5.5   
+33   40      Nathan Bihlet             m    FRA | 1399 1437  | 3.0  18.5 17.5  5     
+34   5    CN Buchicchio, Giancarlo     m    ITA | 2002 1420  | 3.0  18.5 17.5  4     
+35   23   2N Gianolla, Matteo          m    ITA | 1538 1556  | 2.5  27   24.5  6.75  
+36   34      Leonardo Finotti          m    ITA | 1399 1447  | 2.5  20.5 19.5  5.25  
+37   45      ZANGHERI FRANCESCO        m    ITA | 1399 1432  | 2.5  19.5 18.5  6.25  
+38   36      Maggio Andrea             m    ITA | 1399 1378  | 2.5  17   16    3.25  
+39   22   2N Mattiello, Margherita     f    ITA | 1573 1435  | 2.0  26   23.5  5     
+40   33      Lautenbach, Karl Albert   m    GER | 1399 1502  | 2.0  25.5 23    5.5   
+41   32      Gottardi Stefano          m    ITA | 1399 1351  | 2.0  22   21    3     
+42   26      De Paoli Sofia            f    ITA | 1399 1404  | 2.0  21   20    3.5   
+43   28      DELLA COLLETTA GABRIELE   m    ITA | 1399 1323  | 2.0  16   16    1     
+44   35      Lupo, Matteo              m    ITA | 1399 1237  | 1.0  20   18    2     
+45   27      Debbah Mara               f    ITA | 1399 1176  | 1.0  15   15    0     
+46   31      Gazzato,Marco             m    ITA | 1399 717   | 0.0  21   20    0     
+
+Generato da Vesus - https://vesus.org

@@ -1,0 +1,55 @@
+ Circuito della Specola: Torneo 8 di 10
+16/04/2026, 16/04/2026
+
+Classifica al turno 7
+
+Pos. Num.    Nome                       Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+--------------------------------------------------------------------------------------
+1    7    CN Guernieri, Luca            m    ITA | 1944 2023  | 6.0  29   27    24.5  
+2    12   1N Boerci, Leonardo           m    ITA | 1856 1978  | 6.0  24.5 22.5  21    
+3    1    CN Zenari, Marco              m    ITA | 2064 2140  | 5.5  28.5 28    20.75 
+4    3    CN Garonzi, Martino           m    ITA | 2019 1980  | 5.5  26   24    18.75 
+5    11   1N Feltrin, Francesco         m    ITA | 1866 1917  | 5.0  29   26.5  19.5  
+6    4    CN Buchicchio, Giancarlo      m    ITA | 2002 1969  | 5.0  28.5 25    19.25 
+7    17   1N Serafini, Luigi            m    ITA | 1795 1913  | 5.0  27.5 25.5  17    
+8    10   1N De Bona, Filippo           m    ITA | 1892 1854  | 5.0  27   25    16.25 
+9    2    CN Brunelli, Giovanni         m    ITA | 2057 1993  | 4.5  31.5 28    18    
+10   20   2N Pintonello, Francesco      m    ITA | 1711 1873  | 4.5  31   28.5  18    
+11   16   1N Scarpa, Claudia            f    ITA | 1801 1794  | 4.5  28.5 25.5  14.75 
+12   6    1N Paoli, Thomas              m    ITA | 1967 1739  | 4.5  23.5 21.5  14.25 
+13   8    1N Zanotto, Enrico            m    ITA | 1895 1723  | 4.0  26.5 24    12    
+14   18   1N Geromel, Eddy              m    ITA | 1759 1793  | 4.0  26   24    11.5  
+15   19   2N Cescatti, Riccardo         m    ITA | 1755 1673  | 4.0  26   23.5  12.5  
+16   9       Breitman, Nelson Rodrigues m    BRA | 1894 1606  | 4.0  25.5 23    13.5  
+17   26   2N Gianolla, Matteo           m    ITA | 1538 1602  | 4.0  21   19    11.5  
+18   5    1N Boraso, Francesco          m    ITA | 1972 1858  | 3.5  34   30    16.75 
+19   15      Ghasemi, Mohammadhossein   m    ISL | 1826 1761  | 3.5  29.5 26.5  12    
+20   41      Verdelli, Francesco        m    ITA | 1399 1734  | 3.5  26.5 24.5  11.25 
+21   28      Casadio, Matteo            m    ITA | 1399 1576  | 3.5  23.5 21.5  8.75  
+22   13   1N Scagliarini, Tomas         m    ITA | 1841 1566  | 3.5  23   21    9.75  
+23   23   2N Piovesan, Sara             f    ITA | 1669 1617  | 3.5  23   21    7.75  
+24   25   2N Mattiello, Margherita      f    ITA | 1600 1556  | 3.5  22   20    8.75  
+25   24   2N Strenghetto, Paolo         m    ITA | 1645 1632  | 3.5  20   19.5  7.75  
+26   14   1N Celadin, Fabio             m    ITA | 1834 1509  | 3.5  19   17    7.75  
+27   37      Mialich, Daniele           m    ITA | 1399 1549  | 3.0  22.5 21.5  6     
+28   30      Ferialdi, Francesco        m    ITA | 1399 1595  | 3.0  22.5 20.5  8.5   
+29   29      D'Este, Nicolò             m    ITA | 1399 1578  | 3.0  22   21    5     
+30   36      Malatesta, Francesco       m    ITA | 1399 1553  | 3.0  22   20    7.5   
+31   33      Gay, Alessandro            m    GER | 1399 1532  | 3.0  21   20.5  4.5   
+32   45   CN GENNARI JACOPO             m    ITA | 2103 2293  | 3.0  16.5 13.5  4.5   
+33   40      Uderzo, Dorian             m    ITA | 1399 1605  | 2.5  27   24.5  7.75  
+34   35      Iervolino, Saverio         m    ITA | 1399 1566  | 2.5  26.5 24    7.75  
+35   32      Galligioni, Tommaso        m    ITA | 1399 1497  | 2.5  23.5 21.5  8     
+36   21   2N Rocco, Diego               m    ITA | 1700 1517  | 2.5  20.5 19.5  5.5   
+37   27      Alovisi, Francesco         m    ITA | 1399 1534  | 2.0  27   25    6.5   
+38   34      Gentili, Claudio           m    ITA | 1399 1518  | 2.0  22   21.5  4     
+39   38      Novellini, Gianluca        m    ITA | 1399 1506  | 2.0  21.5 21    3.5   
+40   43      Zangheri, Francesco        m    ITA | 1399 1365  | 2.0  21.5 20.5  3     
+41   39      Skordilis, Achilleas Na    m    GRE | 1399 1312  | 2.0  21.5 19.5  6     
+42   44      Ballotto, Luca                  Ita | 1399 1347  | 2.0  17.5 15.5  3     
+43   31      Fetz, Daniel               m    ITA | 1399 1547  | 1.5  21.5 20    2.25  
+44   42      Virone, Flavja             f    ITA | 1399 649   | 1.0  15.5 14.5  1     
+45   22   1N Belloni, Umberto           m    ITA | 1680 1208  | 0.5  20.5 19    0.75  
+46   46      BYE                        m    ITA | 0    1680  | 0.5  3.5  3     0.25  
+
+Generato da Vesus - https://vesus.org

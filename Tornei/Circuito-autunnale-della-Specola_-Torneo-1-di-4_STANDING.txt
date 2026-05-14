@@ -1,0 +1,43 @@
+ Circuito autunnale della Specola: Torneo 1 di 4
+21/10/2025, 21/10/2025
+
+Classifica al turno 7
+
+Pos. Num.    Nome                      Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+-------------------------------------------------------------------------------------
+1    1    CM Marchesich, Giovanni      m    ITA | 2316 2233  | 6.0  31   28    25.5  
+2    5    1N Paoli, Thomas             m    ITA | 1959 2101  | 6.0  31   28    25    
+3    2    CN Gennari, Jacopo           m    ITA | 2081 2111  | 5.5  30   27    23.75 
+4    7    1N Boraso, Francesco         m    ITA | 1941 1994  | 5.0  30.5 30    19    
+5    16   2N Pintonello, Francesco     m    ITA | 1711 1921  | 5.0  28.5 26.5  17.5  
+6    34      VERDELLI FRANCESCO        m    ITA | 1399 2019  | 5.0  28   26    17    
+7    3    CN Canella, Jacopo           m    ITA | 2067 2026  | 4.5  29.5 27.5  16.25 
+8    9    1N Fanchin, Matteo           m    ITA | 1878 1848  | 4.5  29   26    16.75 
+9    4    CN Brunelli, Giovanni        m    ITA | 2036 1898  | 4.5  25   24    13.75 
+10   6       Breitman,Nelson Rodrigues m    BRA | 1947 1760  | 4.0  29   26    14    
+11   15   1N Serafini, Luigi           m    ITA | 1795 1676  | 4.0  29   26    13.5  
+12   10   1N Rampin, Tommaso           m    ITA | 1876 1816  | 4.0  27   26.5  11.5  
+13   13   1N Celadin, Fabio            m    ITA | 1806 1772  | 4.0  26.5 23.5  13.5  
+14   19      Leonardi, Alberto         m    ITA | 1662 1860  | 4.0  25.5 23.5  12.5  
+15   22   2N Mattiello, Margherita     f    ITA | 1579 1800  | 4.0  24   22    10    
+16   20   2N Assunti, Davide           m    ITA | 1638 1657  | 4.0  20.5 20    8.5   
+17   8    1N De Bona, Filippo          m    ITA | 1891 1658  | 3.5  23   22    8     
+18   32      Rocco Diego               m    ITA | 1399 1577  | 3.5  19.5 18.5  7.5   
+19   14   1N Galluccio, Jacopo         m    ITA | 1800 1622  | 3.0  27.5 24.5  9     
+20   11   1N Chirilov, Marius Giorgian m    ITA | 1871 1689  | 3.0  27   24    9.5   
+21   18   2N Piovesan, Sara            f    ITA | 1670 1693  | 3.0  26.5 24.5  8     
+22   17      OMER ORGEV                m    TUR | 1710 1620  | 3.0  26.5 23.5  9     
+23   31      PASE EMANUELE             m    ITA | 1399 1634  | 3.0  23.5 23    7.5   
+24   25      Celegato, Nicolo          m    ITA | 1399 1589  | 3.0  21   20    7.75  
+25   26      Fetz Daniel               m    ITA | 1399 1550  | 3.0  20   18    7.25  
+26   30      Miolato Andrea            m    ITA | 1399 1623  | 3.0  19.5 19    5.5   
+27   28      Maggio Andrea             m    ITA | 1399 1546  | 3.0  17.5 17    4.5   
+28   23      Quistelli, Federico       m    ITA | 1554 1493  | 3.0  15.5 15    3     
+29   12   1N Boerci, Leonardo          m    ITA | 1856 1466  | 2.0  25   23    5     
+30   33      Sgaravato Daniele         m    ITA | 1399 1371  | 2.0  23   22.5  3.5   
+31   29      Malatesta Francesco       m    ITA | 1399 1405  | 2.0  17   16.5  1     
+32   21      Andrea Aiello             m    ITA | 1600 1251  | 1.0  21   20.5  0.5   
+33   27      Lupo, Matteo              m    ITA | 1399 1101  | 0.5  18.5 18    0.25  
+34   24      Canzoneri Marilena        f    ITA | 1399 1105  | 0.5  17.5 17    0.25  
+
+Generato da Vesus - https://vesus.org

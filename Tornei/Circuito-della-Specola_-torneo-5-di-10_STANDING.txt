@@ -1,0 +1,49 @@
+ Circuito della Specola: torneo 5 di 10
+26/02/2026, 26/02/2026
+
+Classifica al turno 7
+
+Pos. Num.    Nome                     Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+------------------------------------------------------------------------------------
+1    1    CN Gennari, Jacopo          m    ITA | 2064 2258  | 6.5  31   28.5  28.75 
+2    4    1N Boraso, Francesco        m    ITA | 1972 2094  | 6.0  29.5 27.5  23    
+3    33      Prins Thomas             m    ITA | 1399 1905  | 5.5  23   21    18.25 
+4    9    1N Feltrin, Francesco       m    ITA | 1866 1886  | 5.0  32   29    19.5  
+5    3    CN Buchicchio, Giancarlo    m    ITA | 2002 1758  | 5.0  30.5 28.5  19    
+6    12   2N Pintonello, Francesco    m    ITA | 1711 1757  | 5.0  28   25    19    
+7    39      Verdelli, Francesco      m    ITA | 1399 1841  | 5.0  25.5 23    15.5  
+8    28      MIOLATO ANDREA           m    ITA | 1399 1740  | 5.0  24   21.5  15.5  
+9    11   1N Celadin, Fabio           m    ITA | 1806 1874  | 4.5  31.5 28.5  18.25 
+10   8    1N Fanchin, Matteo          m    ITA | 1878 1750  | 4.5  30   27    16.5  
+11   2    CN Brunelli, Giovanni       m    ITA | 2037 1839  | 4.5  27.5 25    14.25 
+12   14   3N Filippi, Marco           m    ITA | 1592 1682  | 4.5  25.5 23.5  15.25 
+13   6    1N Zanotto, Enrico          m    ITA | 1895 1718  | 4.0  29.5 27.5  13    
+14   10      Ghasemi, Mohammadhossein m    ISL | 1826 1697  | 4.0  29   26    15.5  
+15   34   2N ROCCO DIEGO              m    ITA | 1700 1696  | 4.0  26   23.5  13    
+16   32      Popa Mitica liviu        m    ROU | 1399 1592  | 4.0  25   23    13    
+17   40      ZANGHERI FRANCESCO       m    ITA | 1399 1606  | 4.0  22   21    9     
+18   5    1N Paoli, Thomas            m    ITA | 1959 1661  | 3.5  29.5 27.5  11.25 
+19   19      BUGARELLA GIULIO         m    ITA | 1399 1467  | 3.5  27   25.5  9.75  
+20   27      Maggio Andrea            m    ITA | 1399 1627  | 3.5  24.5 22.5  11.25 
+21   15   2N Mattiello, Margherita    f    ITA | 1579 1559  | 3.5  21   19.5  7.75  
+22   7    1N De Bona, Filippo         m    ITA | 1892 1509  | 3.0  31   28    12    
+23   17      Angeli Francesco         m    ITA | 1399 1431  | 3.0  26   24.5  7.5   
+24   13      Baschiera, Alessandro    m    ITA | 1674 1450  | 3.0  24.5 22.5  7     
+25   29      Nathan Bihlet            m    FRA | 1399 1460  | 3.0  24   23    6     
+26   37      Štoka Sedmak Leonard     m    SLO | 1399 1409  | 3.0  24   22    8     
+27   31      Padrin Matteo            m    ITA | 1399 1609  | 3.0  23.5 21.5  8     
+28   38      Tubaro Giovanni          m    ITA | 1399 1278  | 3.0  20.5 19    7.5   
+29   16      Mork, Anders             m    NOR | 1422 1478  | 3.0  20   19    5.5   
+30   18      Ballotto Luca            m    ITA | 1399 1429  | 3.0  18   16    7.5   
+31   21      Fetz Daniel              m    ITA | 1399 1461  | 2.5  24.5 23.5  4.25  
+32   36      Skordilis, Achilleas NA  m    GRE | 1399 1326  | 2.5  23.5 22    7     
+33   22      GALLIGIONI TOMMASO       m    ITA | 1399 1417  | 2.5  22.5 21    5.75  
+34   26      Lupo, Matteo             m    ITA | 1399 1343  | 2.0  24   23    4     
+35   23      Gay, Alessandro          m    GER | 1399 1272  | 2.0  24   22    5     
+36   25      Lenzo Basilio            m    ITA | 1399 1265  | 2.0  20.5 18.5  5     
+37   24      GENTILI CLAUDIO          m    ITA | 1399 1222  | 2.0  19.5 18.5  3     
+38   35      Scalabrin Alessandro     m    ITA | 1399 1195  | 1.5  20   18    3.25  
+39   20      DELLA COLLETTA GABRIELE  m    ITA | 1399 603   | 1.0  17.5 16.5  1     
+40   30      Nazzi Alessandro         m    ITA | 1399 1026  | 0.0  4    4     0     
+
+Generato da Vesus - https://vesus.org

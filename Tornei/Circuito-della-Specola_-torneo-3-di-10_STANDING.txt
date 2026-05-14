@@ -1,0 +1,52 @@
+ Circuito della Specola: torneo 3 di 10
+17/11/2025, 17/11/2025
+
+Classifica al turno 7
+
+Pos. Num.    Nome                      Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+-------------------------------------------------------------------------------------
+1    2    CN Brunelli, Giovanni        m    ITA | 2037 1992  | 6.0  29.5 27    25.5  
+2    1    FM Belli, Giorgio            m    ITA | 2094 2073  | 5.5  31.5 28.5  23.75 
+3    5    CN Guidobene, Davide         m    ITA | 1967 1960  | 5.5  29   27    21    
+4    3    CN Buchicchio, Giancarlo     m    ITA | 2002 1930  | 5.0  34   30    22.5  
+5    13   1N Celadin, Fabio            m    ITA | 1806 2038  | 5.0  30   28    19.25 
+6    42      Rocco Diego               m    ITA | 1399 1867  | 5.0  29.5 27    18.5  
+7    16   2N Pintonello, Francesco     m    ITA | 1711 1926  | 5.0  26.5 24.5  16    
+8    10   1N Boerci, Leonardo          m    ITA | 1856 1707  | 5.0  25.5 24    16.5  
+9    7    1N Tatulli Uva, Alberto      m    ITA | 1898 1822  | 5.0  25   24    14.5  
+10   39      Miolato Andrea            m    ITA | 1399 1810  | 5.0  22.5 21.5  14.25 
+11   8    1N De Bona, Filippo          m    ITA | 1891 1698  | 4.5  28.5 25.5  16    
+12   33      Lautenbach Albert         m    GER | 1399 1784  | 4.0  29.5 26.5  15    
+13   11      Ghasemi, Mohammadhossein  m    ISL | 1826 1728  | 4.0  27.5 24.5  15    
+14   43      VERDELLI FRANCESCO        m    ITA | 1399 1801  | 4.0  26.5 24    14    
+15   9    1N Rampin, Tommaso           m    ITA | 1876 1585  | 4.0  25.5 23.5  12.5  
+16   17      Baymani, Soroush          m    IRI | 1709 1591  | 4.0  22.5 21.5  9     
+17   18   2N Donati, Laura Barbara     f    ITA | 1701 1611  | 3.5  29   26    13.25 
+18   6       Breitman,Nelson Rodrigues m    BRA | 1947 1719  | 3.5  28   26.5  10.25 
+19   19   2N Fava, Giacomo             m    ITA | 1663 1647  | 3.5  27   25    10.25 
+20   12   1N Vignato, Nicolo`          m    ITA | 1820 1627  | 3.5  27   24.5  11.75 
+21   4    CN PENNAZZATO ALESSANDRO     m    ITA | 2000 1578  | 3.5  23   21    9.75  
+22   15   2N Bergamaschi, Matteo       m    ITA | 1783 1444  | 3.5  22   20.5  9.25  
+23   30      Gay, Alessandro           m    GER | 1399 1621  | 3.5  21.5 19.5  8.75  
+24   41      PASE EMANUELE             m    ITA | 1399 1468  | 3.5  20   18.5  9.25  
+25   36      Maggio Andrea             m    ITA | 1399 1696  | 3.0  26.5 24.5  9.5   
+26   21   3N SCARPA LUCA               m    ITA | 1563 1631  | 3.0  25.5 24    7     
+27   29      Fetz Daniel               m    ITA | 1399 1675  | 3.0  24   22    7.5   
+28   22   3N Tatulli Uva, Andrea       m    ITA | 1429 1448  | 3.0  23.5 22    5.5   
+29   25      Bertorotta Matteo         m    NED | 1399 1659  | 3.0  21   19    7.5   
+30   32      Kriens Tomke              m    GER | 1399 1618  | 3.0  21   19    6     
+31   23      Aakster Gijs              m    NED | 1399 1474  | 2.5  27   25    6.75  
+32   14   1N Serafini, Luigi           m    ITA | 1795 1217  | 2.0  23   21    5     
+33   37      Marcato Maurizio          m    ITA | 1399 1413  | 2.0  22.5 20.5  4     
+34   20   2N Mattiello, Margherita     f    ITA | 1579 1380  | 2.0  22   21    4.5   
+35   34      Lupo, Matteo              m    ITA | 1399 1358  | 2.0  19   18    3.5   
+36   26      Bettin Andrea             m    ITA | 1399 1322  | 2.0  18.5 17    3     
+37   38      Marini Lorenzo            m    ITA | 1399 1309  | 2.0  16   15    2.5   
+38   27      De Bona Francesco         m    ITA | 1399 1302  | 1.5  18   16.5  2.75  
+39   31      Gentili Claudio           m    ITA | 1399 1262  | 1.5  17.5 16.5  1.75  
+40   28      De luca Gabriele          m    ITA | 1399 1231  | 1.0  21.5 20    2     
+41   24      Andrea Aiello             m    ITA | 1399       | 0.0  0    0     0     
+41   35      Luttrell, Bryce Davis     m    USA | 1399       | 0.0  0    0     0     
+41   40      Nathan Bihlet             m    FRA | 1399       | 0.0  0    0     0     
+
+Generato da Vesus - https://vesus.org

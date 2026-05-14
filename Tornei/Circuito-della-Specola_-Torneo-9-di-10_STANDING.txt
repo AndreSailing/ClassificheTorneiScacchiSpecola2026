@@ -1,0 +1,52 @@
+ Circuito della Specola: Torneo 9 di 10
+30/04/2026, 30/04/2026
+
+Classifica al turno 7
+
+Pos. Num.    Nome                     Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+------------------------------------------------------------------------------------
+1    1    CN Gennari, Jacopo          m    ITA | 2103 2213  | 6.5  34.5 30.5  31.75 
+2    5    1N Celadin, Fabio           m    ITA | 1834 2040  | 6.0  32.5 30.5  26    
+3    4    1N Rigo, Mario              m    ITA | 1880 1867  | 5.5  32.5 29.5  24.75 
+4    6       Ghasemi, Mohammadhossein m    ISL | 1826 1768  | 5.0  30.5 28.5  18    
+4    43   1N Thomas Paoli             m    ITA | 1960 1884  | 5.0  30.5 28.5  18    
+6    11   2N Pintonello, Francesco    m    ITA | 1711 1751  | 5.0  29.5 26.5  19.5  
+7    3    1N De Bona, Filippo         m    ITA | 1892 1794  | 5.0  29.5 26.5  18    
+8    22      Baun, Nathan             m    ITA | 1399 1789  | 5.0  27.5 25    16    
+9    42      Uderzo, Dorian           m    ITA | 1399 1805  | 5.0  26   25    16    
+10   29      Gay, Alessandro          m    GER | 1399 1829  | 4.5  32   29    18.75 
+11   20   2N Gianolla, Matteo         m    ITA | 1538 1669  | 4.5  27   26    13.75 
+12   32      Maggio, Andrea           m    ITA | 1399 1726  | 4.5  25.5 24.5  13.25 
+13   2    1N Boraso, Francesco        m    ITA | 1972 1781  | 4.0  31   28    14.5  
+14   8    1N Bellon, Antonio          m    ITA | 1773 1608  | 4.0  27   25    12.5  
+15   9    2N Cescatti, Riccardo       m    ITA | 1755 1489  | 4.0  26.5 23.5  13.5  
+16   15   2N Piovesan, Sara           f    ITA | 1669 1631  | 4.0  26   24    11    
+17   19      Quistelli, Federico      m    ITA | 1554 1571  | 4.0  25   23    11    
+18   17   2N Mattiello, Margherita    f    ITA | 1600 1592  | 4.0  24   22    10    
+19   30      Iervolino, Saverio       m    ITA | 1399 1578  | 4.0  19.5 18.5  10.5  
+20   12      Baymani, Soroush         m    IRI | 1709 1498  | 4.0  19.5 17.5  10.5  
+21   33      Marvin, Miller           m    MDA | 1399 1589  | 3.5  25   23    9.75  
+22   10   2N Miolato, Andrea          m    ITA | 1742 1648  | 3.5  24.5 22.5  9.25  
+23   7    1N Serafini, Luigi          m    ITA | 1795 1493  | 3.5  22   19.5  10.25 
+24   23      Casadio, Matteo          m    ITA | 1399 1530  | 3.0  26   24    8     
+25   18   2N Brunazzetto, Luca        m    ITA | 1566 1464  | 3.0  26   24    7.5   
+26   28      Galligioni, Tommaso      m    ITA | 1399 1628  | 3.0  25.5 23.5  9     
+27   35      Novellini, Gianluca      m    ITA | 1399 1682  | 3.0  24.5 22.5  9     
+28   14   1N Belloni, Umberto         m    ITA | 1680 1456  | 3.0  24   22    9.5   
+29   25      D, 'Este Nicolo '        m    ITA | 1399 1579  | 3.0  23.5 21.5  6     
+30   24      Cervo, Antonio           m    ITA | 1399 1476  | 3.0  21   20    6.5   
+31   34      Nathan, Bihlet           m    FRA | 1399 1513  | 3.0  21   20    6     
+32   37      Pase, Emanuele           m    ITA | 1399 1521  | 3.0  21   19    6     
+33   40      Sofia, De Paoli          f    ITA | 1399 1300  | 3.0  20   19    7     
+34   39      Skordilis, Achilleas Na  m    GRE | 1399 1443  | 2.0  25   23    7     
+35   26      Della Colletta, Gabriele m    ITA | 1399 1376  | 2.0  23.5 22.5  3     
+36   13   2N Rocco, Diego             m    ITA | 1700 1370  | 2.0  22.5 20.5  5     
+37   16   2N Pasuto, Raphael          m    ITA | 1666 1241  | 2.0  20.5 18.5  6     
+38   27      Fagotti, Michelangelo    m    ITA | 1399 1311  | 2.0  20   19    3     
+39   38      Sartore, Giulio          m    ITA | 1399 1292  | 2.0  19   18    3     
+40   31      Lupo, Matteo             m    ITA | 1399 1392  | 2.0  18.5 17.5  3     
+41   36      Pascu, Nelu              m    ROU | 1399 1361  | 2.0  17   16    3     
+42   21      Alovisi, Francesco       m    ITA | 1399 1090  | 1.0  22.5 20.5  3     
+43   41      Spehnjak, Thomas         m    ITA | 1399 627   | 1.0  16.5 15.5  1     
+
+Generato da Vesus - https://vesus.org

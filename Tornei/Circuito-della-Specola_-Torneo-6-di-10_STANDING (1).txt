@@ -1,0 +1,41 @@
+ Circuito della Specola: Torneo 6 di 10
+12/03/2026, 12/03/2026
+
+Classifica al turno 7
+
+Pos. Num.    Nome                      Gen. Fed | Elo  Perf. | Pnt. BH   BH/C1 SB    
+-------------------------------------------------------------------------------------
+1    6    1N Chirilov, Marius Giorgian m    ITA | 1871 2178  | 6.5  31   28    27.75 
+2    3    CN Stiz, Massimiliano        m    ITA | 1965 2142  | 6.5  26.5 25.5  23.25 
+3    2    CN Buchicchio, Giancarlo     m    ITA | 2002 1966  | 5.0  34.5 31.5  21.5  
+4    9    1N Serafini, Luigi           m    ITA | 1795 1851  | 5.0  28.5 26.5  17    
+5    4    1N De Bona, Filippo          m    ITA | 1892 1788  | 5.0  24.5 22.5  16.5  
+6    1    CN Brunelli, Giovanni        m    ITA | 2058 1843  | 4.5  29   26    15.25 
+7    11   2N Pintonello, Francesco     m    ITA | 1711 1723  | 4.5  27.5 24.5  15.25 
+8    8    1N Celadin, Fabio            m    ITA | 1806 1786  | 4.5  27   24.5  15.25 
+9    7    1N Boerci, Leonardo          m    ITA | 1856 1697  | 4.5  26   23    15.75 
+10   10   2N Donati, Laura Barbara     f    ITA | 1712 1789  | 4.0  27   25    11    
+11   22      GALLIGIONI TOMMASO        m    ITA | 1399 1548  | 4.0  25.5 23.5  11    
+12   12      Baymani, Soroush          m    IRI | 1709 1589  | 4.0  24.5 22.5  12.5  
+13   5    1N Rampin, Tommaso           m    ITA | 1889 1636  | 4.0  24.5 21.5  13    
+14   31      Uderzo, Dorian            m    ITA | 1399 1623  | 4.0  24   22    12    
+15   32      ZANGHERI FRANCESCO        m    ITA | 1399 1597  | 4.0  22   20    12    
+16   23      Maggio Andrea             m    ITA | 1399 1607  | 3.5  21   19.5  6.75  
+17   15   2N Mazzeo, Carlo             m    ITA | 1671 1626  | 3.0  31   28    12    
+18   16   2N Mattiello, Margherita     f    ITA | 1573 1592  | 3.0  30.5 28    11    
+19   24      MIOLATO ANDREA            m    ITA | 1399 1680  | 3.0  29   26.5  10    
+20   21      Francesco Malatesta       m    ITA | 1399 1529  | 3.0  26   24    9     
+21   14   2N Piovesan, Sara            f    ITA | 1680 1649  | 3.0  26   24    8     
+22   28      ROCCO DIEGO               m    ITA | 1399 1527  | 3.0  24   22    9     
+23   17      Montemurro, Pietro Ivo    m    ITA | 1446 1514  | 3.0  23.5 21.5  7     
+24   18      Ballotto Luca             m    ITA | 1399 1493  | 3.0  20.5 19.5  6     
+25   27      PASE EMANUELE             m    ITA | 1399 1432  | 3.0  19.5 18.5  5     
+26   13   1N Belloni, Umberto          m    ITA | 1680 1461  | 2.5  24   22.5  5.25  
+27   25      Nelu pascu                m    ROU | 1399 1252  | 2.0  22.5 21    3.5   
+28   20      De Bona Francesco              ITA | 1399 1356  | 2.0  21.5 20.5  2.5   
+29   26      Nordin Elbastwisi              EGY | 1399 1333  | 2.0  20.5 19.5  4     
+30   30      SKORDILIS ACHILLEAS       m    GRE | 1399 1220  | 2.0  19   18    3     
+31   19      Canzoneri Marilena        f    ITA | 1399 693   | 1.0  19.5 18.5  1     
+32   29      Rotundo Carlos            m    ITA | 1399 669   | 0.0  10   10    0     
+
+Generato da Vesus - https://vesus.org
